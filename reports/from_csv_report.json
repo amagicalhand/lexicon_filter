@@ -1,0 +1,87 @@
+[
+  {
+    "bvid": "BV1zz00000003",
+    "title": "【CSV示例】社会话题讨论",
+    "decision": "SKIP",
+    "score": 0.686,
+    "reasons": [
+      "命中种子词: 女拳×1, 理中客×1, 藤壶×1, 圈地×1, 集美×1",
+      "2 条评论含反感语境量词（恶心/滚/举报…）",
+      "评论呈现对立/要求行动语境（不/无/删除/为什么…）"
+    ],
+    "hits": {
+      "女拳": 1,
+      "理中客": 1,
+      "藤壶": 1,
+      "圈地": 1,
+      "集美": 1
+    },
+    "flag_count": 5,
+    "interaction": {
+      "reply": 2100.0,
+      "like": 16000.0,
+      "view": 750000.0,
+      "reply/view": 0.0028,
+      "like/view": 0.021333333333333333,
+      "reply/like": 0.13125
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "删了吧，乌烟瘴气的"
+    ]
+  },
+  {
+    "bvid": "BV1zz00000001",
+    "title": "【CSV示例】数码产品横评",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [
+      "高赞视频 like/view=0.0788（非命中，倾向 ALLOW）"
+    ],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 360.0,
+      "like": 41000.0,
+      "view": 520000.0,
+      "reply/view": 0.0006923076923076923,
+      "like/view": 0.07884615384615384,
+      "reply/like": 0.00878048780487805
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "做工比上代好多了",
+      "已入手，真香",
+      "性价比可以，但不推荐OEM版",
+      "散热不错，性能释放稳定",
+      "续航一般，中规中矩"
+    ]
+  },
+  {
+    "bvid": "BV1zz00000002",
+    "title": "【CSV示例】深夜食堂探店",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [
+      "高赞视频 like/view=0.1167（非命中，倾向 ALLOW）"
+    ],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 120.0,
+      "like": 21000.0,
+      "view": 180000.0,
+      "reply/view": 0.0006666666666666666,
+      "like/view": 0.11666666666666667,
+      "reply/like": 0.005714285714285714
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "下次带朋友去",
+      "看饿了，收藏了",
+      "碳水爆炸，但是快乐",
+      "老板人很好",
+      "这家店确实值得去"
+    ]
+  }
+]

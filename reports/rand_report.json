@@ -1,0 +1,308 @@
+[
+  {
+    "bvid": "BV1zz00000003",
+    "title": "【CSV示例】社会话题讨论",
+    "decision": "SKIP",
+    "score": 0.7,
+    "reasons": [
+      "命中种子词: 女拳×1, 藤壶×1",
+      "1 条评论含反感语境量词（恶心/滚/举报…）",
+      "评论呈现对立/要求行动语境（不/无/删除/为什么…）"
+    ],
+    "hits": {
+      "女拳": 1,
+      "藤壶": 1
+    },
+    "flag_count": 2,
+    "interaction": {
+      "reply": 2100.0,
+      "like": 16000.0,
+      "view": 750000.0,
+      "reply/view": 0.0028,
+      "like/view": 0.021333333333333333,
+      "reply/like": 0.13125
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "删了吧，乌烟瘴气的",
+      "理中客集合，两边都有问题",
+      "这话题也被圈地了？",
+      "集美们冲鸭"
+    ]
+  },
+  {
+    "bvid": "BV1bTsQ6dEcw",
+    "title": "全网都在骂老藤壶，这期我来说点不一样的",
+    "decision": "SKIP",
+    "score": 0.595,
+    "reasons": [
+      "命中种子词: 藤壶×3, 女拳×1",
+      "1 条评论含反感语境量词（恶心/滚/举报…）",
+      "评论呈现对立/要求行动语境（不/无/删除/为什么…）"
+    ],
+    "hits": {
+      "女拳": 1,
+      "藤壶": 3
+    },
+    "flag_count": 4,
+    "interaction": {
+      "reply": 14230.0,
+      "like": 38650.0,
+      "view": 1850000.0,
+      "reply/view": 0.007691891891891892,
+      "like/view": 0.020891891891891893,
+      "reply/like": 0.36817593790426906
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "圈地运动是吧，笑死",
+      "楼主你说的不一样在哪？别又是个理中客",
+      "纯路过，这热度也敢蹭",
+      "该删就删，留着过年？"
+    ]
+  },
+  {
+    "bvid": "BV1GZsq6xEzt",
+    "title": "子午线重制版全网首发？先看完再下结论",
+    "decision": "CAUTION",
+    "score": 0.42,
+    "reasons": [
+      "命中种子词: 藤壶×2",
+      "评论呈现对立/要求行动语境（不/无/删除/为什么…）"
+    ],
+    "hits": {
+      "藤壶": 2
+    },
+    "flag_count": 2,
+    "interaction": {
+      "reply": 9800.0,
+      "like": 22000.0,
+      "view": 2600000.0,
+      "reply/view": 0.003769230769230769,
+      "like/view": 0.008461538461538461,
+      "reply/like": 0.44545454545454544
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "已三连，就看不惯赛博圈地",
+      "弹幕已经打起来了，建议关弹幕看",
+      "理中客来报个到，这波我站楼主",
+      "看了评论区才知道圈地是啥意思，离谱",
+      "评论区演起来了，一水的集美在刷屏"
+    ]
+  },
+  {
+    "bvid": "BL_00001",
+    "title": "基线语料：历史评论归档（不含突发事件词）",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [
+      "高赞视频 like/view=0.0800（非命中，倾向 ALLOW）"
+    ],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 3000.0,
+      "like": 80000.0,
+      "view": 1000000.0,
+      "reply/view": 0.003,
+      "like/view": 0.08,
+      "reply/like": 0.0375
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "中立评价，不吹不黑",
+      "中规中矩吧",
+      "关注很久了，一直很稳",
+      "客观中立，点赞",
+      "希望多出这样的干货"
+    ]
+  },
+  {
+    "bvid": "BL_00002",
+    "title": "基线语料：旧评论区",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [
+      "高赞视频 like/view=0.0625（非命中，倾向 ALLOW）"
+    ],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 1500.0,
+      "like": 50000.0,
+      "view": 800000.0,
+      "reply/view": 0.001875,
+      "like/view": 0.0625,
+      "reply/like": 0.03
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "二刷路过",
+      "以前的评论区真干净",
+      "以前评论少但真诚",
+      "弹幕也很和谐",
+      "当年就关注了"
+    ]
+  },
+  {
+    "bvid": "BV16C1Nz7EBe",
+    "title": "Mikan 还是对味，老番补完计划 vol.3",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [
+      "高赞视频 like/view=0.1457（非命中，倾向 ALLOW）"
+    ],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 890.0,
+      "like": 61200.0,
+      "view": 420000.0,
+      "reply/view": 0.002119047619047619,
+      "like/view": 0.1457142857142857,
+      "reply/like": 0.01454248366013072
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "BGM 是什么，好听",
+      "弹幕护体，评论区很干净",
+      "感谢剪辑，收藏了",
+      "求更新第三季！",
+      "画质修复版好评"
+    ]
+  },
+  {
+    "bvid": "BV1hex00000X",
+    "title": "新人报道：第一支vlog，国庆去哪儿玩",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [
+      "高赞视频 like/view=0.0600（非命中，倾向 ALLOW）"
+    ],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 42.0,
+      "like": 900.0,
+      "view": 15000.0,
+      "reply/view": 0.0028,
+      "like/view": 0.06,
+      "reply/like": 0.04666666666666667
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "国庆去人太多了，机智",
+      "已三连，期待下一期",
+      "拍得不错，加油新人",
+      "支持萌新up主",
+      "收藏当旅游攻略了"
+    ]
+  },
+  {
+    "bvid": "BV1tPsm6GEHU",
+    "title": "三分钟看完一部新番，速通解说 #42",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [
+      "高赞视频 like/view=0.1306（非命中，倾向 ALLOW）"
+    ],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 620.0,
+      "like": 40500.0,
+      "view": 310000.0,
+      "reply/view": 0.002,
+      "like/view": 0.13064516129032258,
+      "reply/like": 0.015308641975308642
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "以前没关注，现在关注了",
+      "声音好催眠，但内容很顶",
+      "已投币",
+      "求速通那部冷门番",
+      "看完马上去补番了"
+    ]
+  },
+  {
+    "bvid": "BV1trpc6CEZN",
+    "title": "藤壶事件后续，「够童」童年站到底怎么了",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 7200.0,
+      "like": 15000.0,
+      "view": 980000.0,
+      "reply/view": 0.007346938775510204,
+      "like/view": 0.015306122448979591,
+      "reply/like": 0.48
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "举报了，等一个后续",
+      "够童站真是从头烂到尾，官方装死",
+      "女👊别来沾边行吗",
+      "子午线都烧断了，还在圈地呢",
+      "理中客说两边都有问题，真会端水"
+    ]
+  },
+  {
+    "bvid": "BV1zz00000001",
+    "title": "【CSV示例】数码产品横评",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [
+      "高赞视频 like/view=0.0788（非命中，倾向 ALLOW）"
+    ],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 360.0,
+      "like": 41000.0,
+      "view": 520000.0,
+      "reply/view": 0.0006923076923076923,
+      "like/view": 0.07884615384615384,
+      "reply/like": 0.00878048780487805
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "做工比上代好多了",
+      "已入手，真香",
+      "性价比可以，但不推荐OEM版",
+      "散热不错，性能释放稳定",
+      "续航一般，中规中矩"
+    ]
+  },
+  {
+    "bvid": "BV1zz00000002",
+    "title": "【CSV示例】深夜食堂探店",
+    "decision": "ALLOW",
+    "score": 0.0,
+    "reasons": [
+      "高赞视频 like/view=0.1167（非命中，倾向 ALLOW）"
+    ],
+    "hits": {},
+    "flag_count": 0,
+    "interaction": {
+      "reply": 120.0,
+      "like": 21000.0,
+      "view": 180000.0,
+      "reply/view": 0.0006666666666666666,
+      "like/view": 0.11666666666666667,
+      "reply/like": 0.005714285714285714
+    },
+    "bursty_terms": [],
+    "sample_comments": [
+      "下次带朋友去",
+      "看饿了，收藏了",
+      "碳水爆炸，但是快乐",
+      "老板人很好",
+      "这家店确实值得去"
+    ]
+  }
+]
